@@ -1,0 +1,147 @@
+:root {
+  --accent: #0b6efd;
+  --muted: #6b7280;
+  --bg: #f8fafc;
+  --card: #ffffff;
+  --text: #374151;
+}
+
+.classes-container {
+  min-height: 100vh;
+  background: var(--bg);
+  font-family: Inter, sans-serif;
+  color: var(--text);
+}
+
+.classes-header {
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  color: white;
+  padding: 40px 20px;
+  text-align: center;
+}
+
+.classes-header h1 {
+  margin: 0 0 10px;
+  font-size: 2.5rem;
+}
+
+.classes-header p {
+  margin: 0;
+  font-size: 1.2rem;
+  opacity: 0.9;
+}
+
+.week-navigation {
+  display: flex;
+  justify-content: center;
+  gap: 10px;
+  padding: 20px;
+  flex-wrap: wrap;
+}
+
+.week-btn {
+  padding: 10px 20px;
+  border: 2px solid var(--accent);
+  background: white;
+  color: var(--accent);
+  border-radius: 25px;
+  cursor: pointer;
+  font-weight: 600;
+  transition: all 0.3s ease;
+}
+
+.week-btn:hover {
+  background: var(--accent);
+  color: white;
+}
+
+.week-btn.active {
+  background: var(--accent);
+  color: white;
+}
+
+.week-content {
+  max-width: 800px;
+  margin: 0 auto;
+  padding: 20px;
+}
+
+.week-card {
+  background: var(--card);
+  border-radius: 12px;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.1);
+  padding: 30px;
+  margin-bottom: 20px;
+}
+
+.week-card h2 {
+  color: var(--accent);
+  margin-bottom: 20px;
+  font-size: 1.8rem;
+}
+
+.content-section {
+  margin-bottom: 25px;
+}
+
+.content-section h3 {
+  color: var(--text);
+  margin-bottom: 10px;
+  font-size: 1.3rem;
+}
+
+.content-section p {
+  line-height: 1.6;
+  margin: 0;
+}
+
+.content-section ul {
+  padding-left: 20px;
+}
+
+.content-section li {
+  margin-bottom: 8px;
+  line-height: 1.5;
+}
+
+.submit-btn {
+  background: var(--accent);
+  color: white;
+  border: none;
+  padding: 12px 24px;
+  border-radius: 8px;
+  cursor: pointer;
+  font-weight: 600;
+  transition: background 0.3s ease;
+}
+
+.submit-btn:hover {
+  background: #0056b3;
+}
+
+.classes-footer {
+  text-align: center;
+  padding: 40px 20px;
+  color: var(--muted);
+  background: white;
+  border-top: 1px solid #e5e7eb;
+}
+
+@media (max-width: 768px) {
+  .classes-header h1 {
+    font-size: 2rem;
+  }
+
+  .week-card {
+    padding: 20px;
+  }
+
+  .week-navigation {
+    gap: 5px;
+  }
+
+  .week-btn {
+    padding: 8px 16px;
+    font-size: 0.9rem;
+  }
+}
