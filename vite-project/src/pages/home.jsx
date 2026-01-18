@@ -20,6 +20,7 @@ export default function Home() {
 					<div className="cta-row">
 						<a className="btn primary" href="#courses">View Courses</a>
 						<a className="btn outline" href="#signup">Get Started</a>
+						<a className="btn outline" href="#signup">Get Started</a>
 					</div>
 				</div>
 			</header>
